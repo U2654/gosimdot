@@ -7,7 +7,7 @@
 
 ## Overview
 
-The application ([`app/graph_main.tscn`](file:///Users/matthias/git-repos/gosimdot/app/graph_main.tscn)) allows users to visually assemble, configure, run, and step through discrete-event queueing networks, assembly lines, and routing pipelines without writing code. Preconfigured networks can be loaded from the **Examples** menu or saved and loaded as JSON files (found in [`app/networks/`](file:///Users/matthias/git-repos/gosimdot/app/networks/)).
+The application ([`app/graph_main.tscn`](graph_main.tscn)) allows users to visually assemble, configure, run, and step through discrete-event queueing networks, assembly lines, and routing pipelines without writing code. Open `app/graph_main.tscn` in the Godot Editor and press `F6` (`Cmd + R` on macOS, **Run Current Scene**) to launch it. Preconfigured networks can be loaded from the **Examples** menu or saved and loaded as JSON files (found in [`app/networks/`](networks/)).
 
 ![GoSimDot Network Flow Editor](screenshot_app_network.png)
 

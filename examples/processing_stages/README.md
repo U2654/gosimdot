@@ -15,7 +15,7 @@ The model reproduces the reference case study formulated in:
 
 ### Workflow & Product Types
 
-Items of two types (**Type A** and **Type B**, each generated with 50% probability via `Decider.ProbablisticDecider`) enter the system and pass sequentially through three distinct stages:
+Items of two types (**Type A** and **Type B**, generated with 70% Type A and 30% Type B probability via `Decider.ProbablisticDecider`) enter the system and pass sequentially through three distinct stages:
 
 ```
 [Arrivals (λ=0.1)]

@@ -13,8 +13,7 @@ const EXAMPLES := [
 	{"name": "Three Processing Stages", "path": "res://app/networks/three_processing_stages.json"},
 	{"name": "Resource Pool Demo", "path": "res://app/networks/resource.json"},
 	{"name": "Typed Service Delay", "path": "res://app/networks/typed_service_delay.json"},
-	{"name": "Demo Network", "path": "res://app/networks/demo.json"},
-	{"name": "Bank Teller", "path": "res://app/networks/bank_teller.json"}
+	{"name": "Demo Network", "path": "res://app/networks/demo.json"}
 ]
 
 func _ready() -> void:

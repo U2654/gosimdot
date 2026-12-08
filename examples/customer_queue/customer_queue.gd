@@ -97,3 +97,5 @@ func _ready() -> void:
 	var trial_waits = range(num_trials).map(func(s): return run_trial(s))
 	var average_waits = trial_waits.reduce(func(a, b): return a+b, 0) / trial_waits.size()
 	print("Average waiting time: ", average_waits)
+	if DisplayServer.get_name() == "headless":
+		get_tree().quit()

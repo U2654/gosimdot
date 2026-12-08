@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dkp04nax224k5"]
 
-[ext_resource type="Script" uid="uid://12n0cvo34rrq" path="res://dining_philosophers/plotting/dining_philosophers_plotting.gd" id="1_bvec2"]
-[ext_resource type="Script" uid="uid://6qqd3rbw8pet" path="res://dining_philosophers/plotting/draw_plot.gd" id="2_bhyie"]
+[ext_resource type="Script" uid="uid://12n0cvo34rrq" path="res://examples/dining_philosophers/plotting/dining_philosophers_plotting.gd" id="1_bvec2"]
+[ext_resource type="Script" uid="uid://6qqd3rbw8pet" path="res://examples/dining_philosophers/plotting/draw_plot.gd" id="2_bhyie"]
 
 [node name="DiningPhilosophersPlotting" type="Control" unique_id=1891186203]
 layout_mode = 3
@@ -40,7 +40,7 @@ layout_mode = 2
 [node name="PFLabel" type="Label" parent="HBoxContainer/VBoxContainer/PFHBoxContainer" unique_id=170434575]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.4, 0.4, 0.4, 1)
-text = "Number philsophers from: "
+text = "Number philosophers from: "
 
 [node name="PFLineEdit" type="LineEdit" parent="HBoxContainer/VBoxContainer/PFHBoxContainer" unique_id=960545591]
 layout_mode = 2

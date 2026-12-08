@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://fdrvbgims3x0"]
 
-[ext_resource type="Script" uid="uid://pmx4ffiupgn" path="res://dining_philosophers/animation/dining_philosophers_animation.gd" id="1_isnih"]
-[ext_resource type="PackedScene" uid="uid://baqbpwqccpxnl" path="res://dining_philosophers/animation/philosopher.tscn" id="2_d7m6n"]
-[ext_resource type="PackedScene" uid="uid://cttmcjc5afu48" path="res://dining_philosophers/animation/fork.tscn" id="3_f8ilr"]
-[ext_resource type="Script" uid="uid://boafqrx3j78d0" path="res://dining_philosophers/dining_philosophers.gd" id="4_6r6lt"]
+[ext_resource type="Script" uid="uid://pmx4ffiupgn" path="res://examples/dining_philosophers/animation/dining_philosophers_animation.gd" id="1_isnih"]
+[ext_resource type="PackedScene" uid="uid://baqbpwqccpxnl" path="res://examples/dining_philosophers/animation/philosopher.tscn" id="2_d7m6n"]
+[ext_resource type="PackedScene" uid="uid://cttmcjc5afu48" path="res://examples/dining_philosophers/animation/fork.tscn" id="3_f8ilr"]
+[ext_resource type="Script" uid="uid://boafqrx3j78d0" path="res://examples/dining_philosophers/dining_philosophers.gd" id="4_6r6lt"]
 [ext_resource type="Script" uid="uid://b6xjn8vu0p2je" path="res://addons/gosimdot/core/simulation_manager.gd" id="5_3niae"]
 
 [node name="DiningPhilosophersExample" type="Node2D" unique_id=1801135494]

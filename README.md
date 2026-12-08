@@ -200,19 +200,31 @@ Test scenes and test scripts for automated validation:
 
 ### Running in the Godot Editor
 1. Open the project in **Godot 4.x**.
-2. Run any example scene directly (e.g., `examples/booking_clerk/clerk_example.tscn`, [Dining Philosophers](examples/dining_philosophers/README.md) at `examples/dining_philosophers/animation/dining_philosophers_animation3.tscn`, or [Processing Stages](examples/processing_stages/README.md) at `examples/processing_stages/three_processing_stages_vis.tscn`) by pressing `F6`.
-3. To test the node-based workflow editor, open and run `app/graph_main.tscn` (see [App README](app/README.md)).
+2. Run any example scene directly (e.g., `examples/booking_clerk/clerk_example.tscn`, [Dining Philosophers](examples/dining_philosophers/README.md) at `examples/dining_philosophers/animation/dining_philosophers_animation3.tscn`, or [Processing Stages](examples/processing_stages/README.md) at `examples/processing_stages/three_processing_stages_vis.tscn`) by pressing `F6` (`Cmd + R` on macOS). Note that `examples/booking_clerk/clerk_example.tscn` runs as a headless/console-only model (without graphical output) and writes its results directly to the Godot Editor's **Output** panel.
+   - To run the Dining Philosophers parameter sweep and plot mean waiting times across $N = 2 \dots 21$, open `examples/dining_philosophers/plotting/dining_philosophers_plotting.tscn`, press `F6` (`Cmd + R` on macOS), and click **Run** (default `Number runs = 1000`).
+3. To test the node-based workflow editor, open `app/graph_main.tscn` in Godot and press `F6` (`Cmd + R` on macOS, **Run Current Scene**) (see [App README](app/README.md)).
 
 ### Running Headlessly (Command Line)
-To execute simulations without GUI rendering for batch experiments and benchmarks:
+Ensure the `godot` binary (Godot 4.x) is accessible in your system `PATH` (for example, by creating a symbolic link), or substitute the full path to the Godot executable (e.g., `/Applications/Godot.app/Contents/MacOS/Godot` on macOS).
+
+To execute simulations without GUI rendering for batch experiments and benchmarks, run the `.tscn` scenes from the repository root:
 
 ```bash
 # Run the booking clerk example
-godot --headless -s examples/booking_clerk/clerk_example.gd
+godot --headless examples/booking_clerk/clerk_example.tscn
 
 # Run the M/M/3 queue benchmark
-godot --headless -s examples/customer_queue/customer_queue.gd
+godot --headless examples/customer_queue/customer_queue.tscn
+
+# Run the Dining Philosophers parameter sweep (N = 2..21)
+godot --headless examples/dining_philosophers/headless.tscn
 ```
+
+---
+
+## Versioning
+
+Current version: **0.1.2** (see [CHANGELOG.md](CHANGELOG.md) for release history).
 
 ---
 

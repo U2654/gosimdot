@@ -133,13 +133,9 @@ dining_philosophers/
 
 ### 1. Headless Benchmarks
 
-Execute parameter sweeps (testing $N = 2 \dots 21$ philosophers over 50,000 simulation steps) directly from the command line:
+Execute parameter sweeps (testing $N = 2 \dots 21$ philosophers over 50,000 simulation time units) directly from the command line:
 
 ```bash
-# Run headless simulation script
-godot --headless -s examples/dining_philosophers/headless.gd
-
-# Or run headless scene directly
 godot --headless examples/dining_philosophers/headless.tscn
 ```
 
@@ -162,7 +158,7 @@ godot examples/dining_philosophers/animation/dining_philosophers_animation3.tscn
 
 ### 3. Interactive Plotting Dashboard
 
-Launch the plotting interface to run synchronous batch replications and visualize average waiting times across varying philosopher counts:
+Open `examples/dining_philosophers/plotting/dining_philosophers_plotting.tscn` in the Godot Editor (press `F6`, or `Cmd + R` on macOS) or launch it via the CLI below, then click **Run** to execute synchronous batch replications across varying philosopher counts ($N = 2 \dots 21$, default `Number runs = 1000`) and plot the average waiting times:
 
 ![Dining Philosophers Plotting Dashboard](dining_philosophers_plotting.png)
 

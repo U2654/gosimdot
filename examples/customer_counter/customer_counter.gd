@@ -97,3 +97,5 @@ func _ready() -> void:
 	customer_generator()
 	# run
 	sim.simulate_synchronous()
+	if DisplayServer.get_name() == "headless":
+		get_tree().quit()

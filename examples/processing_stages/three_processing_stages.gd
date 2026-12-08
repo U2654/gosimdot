@@ -22,8 +22,8 @@ func _ready() -> void:
 	add_child(sim)
 	
 	product_type_creation_decider = Decider.ProbablisticDecider.new()
-	product_type_creation_decider.add_option("A", 0.5)
-	product_type_creation_decider.add_option("B", 0.5)
+	product_type_creation_decider.add_option("A", 0.7)
+	product_type_creation_decider.add_option("B", 0.3)
 
 	pre_processing.name = "Pre"
 	pre_processing.sim = sim
@@ -50,6 +50,11 @@ func _ready() -> void:
 
 	sim.run_duration = max_simulation_time
 	sim.schedule_event(td_arrival.get_interval(), item_arrives)
+
+	if DisplayServer.get_name() == "headless" and get_parent() == get_tree().root:
+		sim.simulate_synchronous()
+		print("Three Processing Stages simulation finished at t = %.2f" % sim.sim_clock)
+		get_tree().quit()
 
 func run():
 	sim.simulate()

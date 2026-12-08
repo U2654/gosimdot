@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cttmcjc5afu48"]
 
-[ext_resource type="Texture2D" uid="uid://dkqpoeolykfgf" path="res://dining_philosophers/animation/fork.png" id="1_dores"]
+[ext_resource type="Texture2D" uid="uid://dkqpoeolykfgf" path="res://examples/dining_philosophers/animation/fork.png" id="1_dores"]
 
 [node name="Fork2D" type="Node2D" unique_id=1651482775]
 

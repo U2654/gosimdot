@@ -40,8 +40,9 @@ func _ready() -> void:
 	c_personal.print_stats()
 	c_phone.print_stats()
 
-	await get_tree().create_timer(1).timeout
-	for child in get_children():
-		child.queue_free()
-	
-	get_tree().quit()
+	if DisplayServer.get_name() == "headless":
+		for child in get_children():
+			child.queue_free()
+		get_tree().quit()
+	else:
+		print("Simulation finished (headless/console-only model). Output is written to the Godot Output panel above.")
