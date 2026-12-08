@@ -1,9 +1,11 @@
 extends GraphEdit
 
 func _on_connection_request(from_node: StringName, from_port: int, to_node: StringName, to_port: int) -> void:
+	var source = get_node_or_null(str(from_node))
+	var target = get_node_or_null(str(to_node))
+	if source == null or target == null:
+		return
 	connect_node(from_node, from_port, to_node, to_port)
-	var source = get_node(str(from_node))
-	var target = get_node(str(to_node))
 	if target.get_input_port_type(to_port) == 1:
 		if (source.informs_output):
 			source.connect_output(from_port, target, to_port)
@@ -17,9 +19,11 @@ func _on_connection_request(from_node: StringName, from_port: int, to_node: Stri
 	_notify_status()
 
 func _on_disconnection_request(from_node: StringName, from_port: int, to_node: StringName, to_port: int) -> void:
+	var source = get_node_or_null(str(from_node))
+	var target = get_node_or_null(str(to_node))
+	if source == null or target == null:
+		return
 	disconnect_node(from_node, from_port, to_node, to_port)
-	var source = get_node(str(from_node))
-	var target = get_node(str(to_node))
 
 	if target.get_input_port_type(to_port) == 1:
 		if (source.informs_output):

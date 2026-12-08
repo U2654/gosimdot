@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.1.2] - 2026-12-08
 
 ### Fixed
+- Fixed a crash in the Flow-Based UI (`app/gui/menu_bar.gd`, `app/graph_main.gd`) when switching between saved networks (e.g. `router_2way.json` to `router_3way.json`) by detaching cleared `GraphNode` children synchronously via `remove_child()` before freeing them and guarding missing connection endpoints.
+- Updated `examples/booking_clerk/clerk_example.gd` to show a completion summary dialog with a **Close Window** button when run in the Godot Editor while keeping headless CLI termination unchanged.
 - Aligned the Three Processing Stages procedural example (`examples/processing_stages/three_processing_stages.gd`, `examples/processing_stages/README.md`) and Flow-Based UI network (`app/networks/three_processing_stages.json`) to the 70%/30% Type A/B product mix (Lang et al., 2021), adding per-server `DelayDecide` nodes (`DelayDecide2`, `DelayDecide3`) so sequence-dependent setups are tracked independently per workstation.
 - Updated headless CLI instructions in `README.md` and `examples/dining_philosophers/README.md` to launch `.tscn` scenes directly (`godot --headless <scene.tscn>`) instead of passing `Node`-derived scripts with `-s`.
 - Updated `examples/booking_clerk/clerk_example.gd` so `get_tree().quit()` is only called in headless mode, keeping the window open with a console notice when run from the Godot Editor.

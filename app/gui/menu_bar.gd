@@ -131,6 +131,7 @@ func clear_graph():
 	ge.clear_connections()
 	for child in ge.get_children():
 		if child is GraphNode:
+			ge.remove_child(child)
 			child.queue_free()
 	await get_tree().process_frame 
 	
